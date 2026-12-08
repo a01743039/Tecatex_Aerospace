@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TECATEX AEROSPACE · TECATEX LIGHT — Rocket Tec Sinaloa 2026</title>
+<meta name="description" content="Portafolio digital del equipo TECATEX AEROSPACE (Grupo 502, Equipo 01) en Rocket Tec Sinaloa 2026: diseño, simulación, construcción y vuelo del cohete TECATEX LIGHT.">
+<meta name="theme-color" content="#0B0B0B">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700;800;900&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="estrellas" aria-hidden="true"></canvas>
+<div class="nebulosa" aria-hidden="true"></div>
+
+<!-- ================= NAVEGACIÓN ================= -->
+<nav class="nav" aria-label="Principal">
+  <div class="nav-in">
+    <a href="#inicio" class="nav-logo" aria-label="TECATEX AEROSPACE, inicio"><img src="logo-horizontal-blanco.png" alt="TECATEX AEROSPACE"></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+    <ul id="menu">
+      <li><a href="#equipo">Equipo</a></li>
+      <li><a href="#mision">Misión</a></li>
+      <li><a href="#ruta">Ruta</a></li>
+      <li><a href="#diseno">Diseño</a></li>
+      <li><a href="#pruebas">Pruebas</a></li>
+      <li><a href="#fisica">Física</a></li>
+      <li><a href="#campana">Vuelos</a></li>
+      <li><a href="#resultados">Resultados</a></li>
+      <li><a href="#documentacion">Reporte</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+<!-- ================= 01 · IDENTIDAD / HERO ================= -->
+<section class="hero" id="inicio">
+  <div class="cont hero-grid">
+    <div>
+      <div class="chips">
+        <span class="chip">Rocket Tec Sinaloa 2026</span>
+        <span class="chip">Tec de Monterrey · Campus Sinaloa</span>
+        <span class="chip">Grupo 502 · Equipo 01</span>
+      </div>
+      <h1><span class="equipo">TECATEX AEROSPACE</span>TECATEX<span class="light">LIGHT</span></h1>
+      <p class="slogan">De Sinaloa a la órbita.</p>
+      <p class="lead">Diseñamos, simulamos, construimos y lanzamos un cohete de propulsión sólida para responder una sola pregunta: ¿qué tan bien podemos predecir su vuelo antes de encender el motor?</p>
+      <div class="hero-btns">
+        <a class="btn lleno" href="#resultados">Ver resultados</a>
+        <a class="btn vacio" href="#campana">Ver el lanzamiento</a>
+      </div>
+      <div class="reloj" role="status" aria-label="Tiempo transcurrido desde el despegue de la misión GAMMA">
+        <span class="pulso" aria-hidden="true"></span>
+        <div><div class="s">Misión GAMMA-502-01 · completada · cohete recuperado</div><div class="t" id="reloj">T+ 00d 00:00:00</div></div>
+      </div>
+    </div>
+    <div class="emblema" aria-hidden="true">
+      <div class="orbita o2"></div>
+      <div class="orbita"></div>
+      <img src="logo-emblema-blanco.png" alt="">
+    </div>
+  </div>
+  <div class="scroll">Despegue</div>
+</section>
+
+<!-- Telemetría principal -->
+<div class="telemetria">
+  <div class="cont tele rev">
+    <div><div class="num">59.46<small>m</small></div><div class="dato-lbl">Apogeo predicho · MATLAB</div></div>
+    <div><div class="num">56.7<small>m</small></div><div class="dato-lbl">Apogeo predicho · RPL</div></div>
+    <div><div class="num">57<small>m</small></div><div class="dato-lbl">Apogeo medido · altímetro</div></div>
+    <div><div class="num">0.53<small>%</small></div><div class="dato-lbl">Error de RPL vs. vuelo real</div></div>
+  </div>
+</div>
+
+<!-- Identidad visual -->
+<section id="identidad" style="padding-top:80px">
+  <div class="cont dos">
+    <div class="rev">
+      <div class="etiqueta">01 · Identidad visual</div>
+      <h2>Blanco y negro, como el espacio.</h2>
+      <p class="lead">Nuestro emblema une la Luna, las estrellas y una silueta de cohete en un sello circular de estilo aeroespacial. Lo usamos en el cuerpo del cohete, en los gafetes y en todo el material del equipo, siempre a una sola tinta para que sea legible desde lejos y fácil de reproducir.</p>
+      <div class="mt-s tipos">
+        <div class="t1">Exo 2</div><p class="tenue">Títulos y datos técnicos</p>
+        <div class="t2 mt-s">Montserrat</div><p class="tenue">Textos de apoyo</p>
+      </div>
+    </div>
+    <div class="rev">
+      <div class="paleta">
+        <div class="color" style="background:#0B0B0B"><b>Negro Espacial</b>#0B0B0B</div>
+        <div class="color" style="background:#2E2E2E"><b>Gris Cósmico</b>#2E2E2E</div>
+        <div class="color" style="background:#FFFFFF;color:#0B0B0B"><b>Blanco Lunar</b>#FFFFFF</div>
+      </div>
+      <figure class="figura mt-s">
+        <img src="cohete-tecatex-light.jpg" alt="Cohete TECATEX LIGHT terminado, con ojiva negra, cuerpo blanco con el emblema del equipo, el número 01 y aletas delta blancas" loading="lazy">
+        <figcaption>TECATEX LIGHT terminado: la identidad del equipo y el número 01 van impresos en el cuerpo del cohete.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ================= 02 · CONOCE AL EQUIPO ================= -->
+<section id="equipo">
+  <div class="cont">
+    <div class="rev">
+      <div class="etiqueta">02 · Conoce al equipo</div>
+      <h2>Cinco ingenieros, una misión.</h2>
+      <p class="lead">Somos estudiantes de primer semestre de ingeniería del Tecnológico de Monterrey, Campus Sinaloa. Cada integrante lideró un frente del proyecto y apoyó en los demás. Toca una foto para leer su semblanza.</p>
+    </div>
+
+    <figure class="figura bn mt rev">
+      <img src="gamma-antes.jpg" alt="Foto grupal oficial del equipo TECATEX AEROSPACE antes del lanzamiento GAMMA, con bata, gafete, lentes de seguridad y casco, junto al cohete en la base de lanzamiento" loading="lazy">
+      <figcaption>Foto oficial antes del lanzamiento de la misión GAMMA (4 de diciembre de 2026), con bata, gafete, lentes de seguridad y casco.</figcaption>
+    </figure>
+
+    <div class="equipo-grid mt rev">
+      <button class="miembro" data-bio="bio-isabella"><div class="foto"><img src="equipo-isabella.jpg" alt="María Isabella Domínguez Lizárraga" loading="lazy"></div><div class="rol">Paracaídas y ensamble</div><div class="nombre">María Isabella Domínguez Lizárraga</div><div class="ver">Ver semblanza</div></button>
+      <button class="miembro" data-bio="bio-jorge"><div class="foto"><img src="equipo-jorge.jpg" alt="Jorge Ernesto Rubio Álvarez" loading="lazy"></div><div class="rol">CAD, RPL e impresión 3D</div><div class="nombre">Jorge Ernesto Rubio Álvarez</div><div class="ver">Ver semblanza</div></button>
+      <button class="miembro" data-bio="bio-andrea"><div class="foto"><img src="equipo-andrea.jpg" alt="Andrea Noriega Manjarrez" loading="lazy"></div><div class="rol">Recuperación, masas y MATLAB</div><div class="nombre">Andrea Noriega Manjarrez</div><div class="ver">Ver semblanza</div></button>
+      <button class="miembro" data-bio="bio-daniel"><div class="foto"><img src="equipo-daniel.jpg" alt="Daniel Eduardo Gámez Ibarra" loading="lazy"></div><div class="rol">Seguridad y control de calidad</div><div class="nombre">Daniel Eduardo Gámez Ibarra</div><div class="ver">Ver semblanza</div></button>
+      <button class="miembro" data-bio="bio-hugo"><div class="foto"><img src="equipo-hugo.jpg" alt="Hugo Ahumada Cazarez" loading="lazy"></div><div class="rol">Recuperación, pruebas y documentación</div><div class="nombre">Hugo Ahumada Cazarez</div><div class="ver">Ver semblanza</div></button>
+    </div>
+
+    <div class="tarjeta bio" id="bio-isabella"><img src="equipo-isabella.jpg" alt="" loading="lazy"><div><div class="etiqueta">Ingeniería Civil</div><h3>María Isabella Domínguez Lizárraga</h3><p>Estudiante de primer semestre de Ingeniería Civil en el Tecnológico de Monterrey. Sus intereses académicos se centran en la optimización de procesos y el análisis de estructuras, además de mantener un interés particular por la Ingeniería Industrial. En el proyecto apoyó en el diseño del cohete, fue la responsable de la fabricación del paracaídas y contribuyó con la captura de evidencias y el ensamble del prototipo, aportando habilidades de organización y resolución de problemas. Entre sus metas profesionales destacan realizar prácticas internacionales, desarrollarse en el ámbito empresarial y motivar a más jóvenes, especialmente mujeres, a formar parte de las áreas STEM.</p></div></div>
+    <div class="tarjeta bio" id="bio-jorge"><img src="equipo-jorge.jpg" alt="" loading="lazy"><div><div class="etiqueta">Ingeniería en Electrónica y Semiconductores</div><h3>Jorge Ernesto Rubio Álvarez</h3><p>Estudiante de primer semestre de Ingeniería en Electrónica y Semiconductores en el Tecnológico de Monterrey, Campus Sinaloa. Su interés por la ingeniería surgió a los ocho años con la robótica y se fortaleció mediante proyectos independientes y su participación en competencias de física y ciencias. En este proyecto se encargó de la modelación y la simulación del cohete: desarrolló los diseños de las piezas en SolidWorks, configuró el modelo en Rocket Physics Lab y estuvo a cargo de la impresión 3D de los componentes, experiencia que le permitió conocer el proceso de la ingeniería profesional. A mediano plazo busca fundar un grupo estudiantil de diseño de circuitos integrados y conducir investigación relevante; a largo plazo aspira a trabajar en diseño de hardware en Nvidia, en California, tras cursar un posgrado en Stanford o el MIT.</p></div></div>
+    <div class="tarjeta bio" id="bio-andrea"><img src="equipo-andrea.jpg" alt="" loading="lazy"><div><div class="etiqueta">Ingeniería en Nanotecnología</div><h3>Andrea Noriega Manjarrez</h3><p>Estudiante de primer semestre de Ingeniería en Nanotecnología en el Tecnológico de Monterrey, Campus Sinaloa, con un marcado interés en la investigación científica. Su principal contribución al proyecto consistió en el diseño conceptual y el desarrollo de un prototipo de paracaídas, el modelado de masas del cohete y la fabricación en laboratorio del papel ignífugo que protege el sistema de recuperación. Además, fue un apoyo clave en la simulación en MATLAB y en la elaboración del reporte final. A futuro aspira a consolidar una trayectoria en el ámbito de la investigación aplicada, fortaleciendo sus competencias metodológicas para el desarrollo tecnológico.</p></div></div>
+    <div class="tarjeta bio" id="bio-daniel"><img src="equipo-daniel.jpg" alt="" loading="lazy"><div><div class="etiqueta">Ingeniería Industrial y de Sistemas</div><h3>Daniel Eduardo Gámez Ibarra</h3><p>Estudiante de primer semestre del tronco común de Ingeniería en el Tecnológico de Monterrey, con orientación hacia la Ingeniería Industrial y de Sistemas. Sus intereses académicos se enfocan en la optimización de sistemas, la prevención de riesgos y la gestión operativa. En el proyecto se desempeñó como encargado de seguridad y del control de calidad de las piezas impresas; además, participó en la ejecución de las pruebas de despliegue del sistema de recuperación, colaboró en la confección del paracaídas y en el diseño del cohete mediante propuestas de mejora continua para mitigar posibles fallas. También coordinó las sesiones de trabajo del equipo, destacando por sus habilidades de organización, análisis preventivo y resolución de problemas. Aspira a consolidarse como un ingeniero industrial capaz de dirigir equipos multidisciplinarios en organizaciones de gran escala.</p></div></div>
+    <div class="tarjeta bio" id="bio-hugo"><img src="equipo-hugo.jpg" alt="" loading="lazy"><div><div class="etiqueta">Ingeniería Industrial</div><h3>Hugo Ahumada Cazarez</h3><p>Estudiante de primer semestre de Ingeniería Industrial en el Tecnológico de Monterrey. Sus intereses académicos se centran en adquirir una formación multidisciplinaria dentro de diversas ramas de la ingeniería industrial, con miras a especializarse posteriormente en Ingeniería Mecatrónica. En este proyecto sobre el lanzamiento y la predicción de la trayectoria de un cohete basado en las leyes de Newton, se desempeñó como ingeniero de sistemas de recuperación, pruebas y documentación, y apoyó en el registro y la organización de la documentación técnica del equipo. A futuro busca integrarse a distintas industrias y modelos de negocio para consolidar una trayectoria profesional sólida.</p></div></div>
+
+    <div class="tarjeta mt rev">
+      <h3>Cómo trabajamos</h3>
+      <p>Repartimos el proyecto por frentes —diseño y simulación, sistema de recuperación, propulsión y modelado, seguridad y calidad, documentación— pero ninguna decisión se tomó en solitario. El modelo digital pasaba al taller, las piezas impresas pasaban por control de calidad, y cada prueba de campo regresaba como dato para ajustar la simulación. Las bitácoras, las fotografías y las mediciones nos permitieron reconstruir lo que ocurrió en cada vuelo y defender nuestras conclusiones con evidencia.</p>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ================= 03 · NUESTRA MISIÓN ================= -->
+<section id="mision">
+  <div class="cont">
+    <div class="dos">
+      <div class="rev">
+        <div class="etiqueta">03 · Nuestra misión</div>
+        <h2>¿Qué tan cerca estuvo la predicción?</h2>
+      </div>
+      <div class="rev">
+        <p class="lead">El reto F1025B de Rocket Tec Sinaloa 2026 nos pidió diseñar un cohete de propulsión sólida, predecir su vuelo con modelos físicos y simulación, construirlo y comprobar en campo qué tan buena fue esa predicción.</p>
+        <p><b style="color:#fff">Objetivo:</b> lograr que nuestro cohete alcanzara una altura de entre 50 y 70 m, con un vuelo estable y una recuperación exitosa, y que nuestras predicciones de MATLAB y Rocket Physics Lab coincidieran con la medición del altímetro.</p>
+        <p><b style="color:#fff">Por qué predecir antes de experimentar:</b> cada lanzamiento gasta un motor, materiales y horas de trabajo, y el prototipo puede dañarse al caer. Si solo ajustamos el diseño a prueba y error, necesitamos muchos vuelos para saber si funciona. Si estimamos el apogeo desde antes, cada lanzamiento se convierte en una validación, no en una apuesta.</p>
+      </div>
+    </div>
+
+    <div class="flujo mt rev">
+      <div><div class="paso">01</div><h4>Observar</h4><p class="tenue">Entender la física del vuelo y el comportamiento real del paracaídas.</p></div>
+      <div><div class="paso">02</div><h4>Física → Matemáticas</h4><p class="tenue">Escribir la segunda ley de Newton por fases y resolver las ecuaciones de movimiento.</p></div>
+      <div><div class="paso">03</div><h4>Computación</h4><p class="tenue">Simular el vuelo completo en MATLAB y en Rocket Physics Lab Sinaloa.</p></div>
+      <div><div class="paso">04</div><h4>Experimentar</h4><p class="tenue">Construir, lanzar, medir con altímetro y comparar con la predicción.</p></div>
+    </div>
+
+    <p class="tenue mt-s rev">Reconocemos a nuestros socios formadores, <b style="color:#fff">Optimen</b> y el <b style="color:#fff">Clúster Aeroespacial del Bajío</b>, por acercarnos a los retos reales de la industria aeroespacial.</p>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ================= 04 · RUTA DE INGENIERÍA ================= -->
+<section id="ruta">
+  <div class="cont dos">
+    <div class="rev" style="position:sticky;top:110px">
+      <div class="etiqueta">04 · Nuestra ruta de ingeniería</div>
+      <h2>De la idea al cielo.</h2>
+      <p class="lead">Diez semanas, ocho etapas. Cada una dejó una evidencia y una lección que usamos en la siguiente.</p>
+    </div>
+    <div class="ruta">
+      <div class="hito rev"><span class="punto"></span><div class="cuando">Etapa 1</div><h3>Formación del equipo e identidad visual</h3><p>Nos organizamos en cinco frentes, nombramos al equipo TECATEX AEROSPACE y diseñamos el emblema que llevaría el cohete.</p></div>
+      <div class="hito rev"><span class="punto"></span><div class="cuando">Etapa 2</div><h3>Diseño empírico del paracaídas</h3><p>Probamos tres diseños: uno cuadrado sin orificio, uno hexagonal con orificio y gajos, y el final, hexagonal de polietileno de baja densidad, de unos 20 cm de radio, con un orificio central de 2 cm y bordes recortados en forma de flor. Este último fue el que descendió de forma más controlada.</p></div>
+      <div class="hito rev"><span class="punto"></span><div class="cuando">Etapa 3</div><h3>Modelación física del descenso</h3><p>Soltamos el paracaídas atado a la ojiva desde unos 12 m, con y sin una masa que simulaba el altímetro, midiendo tiempos de caída y desplazamiento horizontal para modelar el arrastre.</p></div>
+      <div class="hito rev"><span class="punto"></span><div class="cuando">Etapa 4</div><h3>Simulaciones aerodinámicas</h3><p>Diseñamos las piezas en SolidWorks y estudiamos la estabilidad del cohete (centro de masa frente a centro de presión) antes de imprimir.</p></div>
+      <div class="hito rev"><span class="punto"></span><div class="cuando">Etapa 5</div><h3>Caracterización experimental del motor</h3><p>Montamos un motor Estes A10-3T sobre un sensor de fuerza PASCO y registramos su curva empuje–tiempo a 100 Hz con SPARKvue.</p></div>
+      <div class="hito rev"><span class="punto"></span><div class="cuando">Etapa 6</div><h3>Diseño y manufactura del cohete</h3><p>Imprimimos ojiva, aletas y portamotor en PLA-AERO y enrollamos el cuerpo en opalina. La versión de cuerpo de PLA que voló en BETA-2 nos enseñó a aligerar el diseño.</p></div>
+      <div class="hito rev"><span class="punto"></span><div class="cuando">Etapa 7</div><h3>Simulación y predicción de vuelo</h3><p>Resolvimos las cuatro fases del vuelo en MATLAB y configuramos el cohete real, pieza por pieza, en Rocket Physics Lab.</p></div>
+      <div class="hito rev"><span class="punto"></span><div class="cuando">Etapa 8</div><h3>Lanzamientos y validación experimental</h3><p>Volamos en BETA-2 y en la misión final GAMMA, donde el altímetro midió 57 m frente a los 56.7 m predichos por RPL.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ================= 05 · DISEÑO Y MANUFACTURA ================= -->
+<section id="diseno">
+  <div class="cont">
+    <div class="rev">
+      <div class="etiqueta">05 · Diseño y manufactura</div>
+      <h2>TECATEX LIGHT, pieza por pieza.</h2>
+      <p class="lead">Un cohete de 34.6 cm de largo y 44.7 g al despegue, con margen de estabilidad de 2.2 calibres. Cada componente se pesó por separado e ingresó con su masa real a la simulación.</p>
+    </div>
+
+    <figure class="figura blanca mt rev">
+      <img src="rpl-cohete.png" alt="Diagrama del cohete diseñado en Rocket Physics Lab: ojiva, altímetro Estes, paracaídas, cuerpo, motor A10-3T y aletas; centro de masa a 20.2 cm, centro de presión a 26.4 cm, margen de estabilidad 2.2 calibres, longitud 34.6 cm" loading="lazy">
+      <figcaption>Diseño final en Rocket Physics Lab Sinaloa: el centro de masa (20.2 cm) queda por delante del centro de presión (26.4 cm), lo que da un margen de estabilidad de 2.2 calibres.</figcaption>
+    </figure>
+
+    <div class="dos mt">
+      <figure class="figura rev"><img src="solidworks-ojiva.png" alt="Modelo en SolidWorks de la ojiva ojival con los orificios de ventilación del altímetro" loading="lazy"><figcaption>SolidWorks · Pieza 01-V10, ojiva ojival con orificios para que el altímetro lea la presión del aire.</figcaption></figure>
+      <figure class="figura rev"><img src="solidworks-aleron.png" alt="Modelo en SolidWorks del alerón delta con pestaña de montaje" loading="lazy"><figcaption>SolidWorks · Pieza 05-V10, alerón delta con pestaña para fijarlo al portamotor.</figcaption></figure>
+    </div>
+
+    <div class="mt rev">
+      <h3>Componentes</h3>
+      <p class="tenue">Masas tomadas del archivo de diseño en RPL.</p>
+    </div>
+    <div class="comp mt-s">
+      <div class="tarjeta rev"><div class="m">4.9<small> g</small></div><h4>Ojiva</h4><p>Ojival, PLA-AERO, 9.4 cm, Ø 28 mm. Aloja el altímetro y sostiene el paracaídas.</p></div>
+      <div class="tarjeta rev"><div class="m">7.8<small> g</small></div><h4>Cuerpo</h4><p>Opalina de 120 g/m² enrollada, 21.6 cm de largo y Ø 28 mm.</p></div>
+      <div class="tarjeta rev"><div class="m">2.6<small> g</small></div><h4>Aletas</h4><p>Cuatro aletas delta en PLA-AERO, cuerda de 70 mm y envergadura de 22 mm.</p></div>
+      <div class="tarjeta rev"><div class="m">3.7<small> g</small></div><h4>Portamotor</h4><p>PLA-AERO. Fija el motor Estes A10-3T y las aletas.</p></div>
+      <div class="tarjeta rev"><div class="m">6.9<small> g</small></div><h4>Paracaídas</h4><p>Hexagonal de 44 cm de diámetro, polietileno de baja densidad, despliegue por eyección.</p></div>
+      <div class="tarjeta rev"><div class="m">9<small> g</small></div><h4>Altímetro</h4><p>Altímetro Estes alojado en la ojiva para medir el apogeo.</p></div>
+      <div class="tarjeta rev"><div class="m">1.8<small> g</small></div><h4>Extras</h4><p>Papel ignífugo fabricado en laboratorio (1 g), cinta (0.3 g) y plastilina (0.5 g).</p></div>
+      <div class="tarjeta rev"><div class="m">8<small> g</small></div><h4>Motor</h4><p>Estes A10-3T de propulsante sólido, con 3 s de retardo antes de la eyección.</p></div>
+    </div>
+
+    <div class="dos mt">
+      <div class="rev">
+        <h3>Materiales</h3>
+        <p><b style="color:#fff">PLA-AERO</b> es un PLA espumado que, al imprimirse, reduce su densidad. Lo usamos para la ojiva, las aletas y el portamotor porque da piezas rígidas con mucho menos peso que el PLA normal. En BETA-2 volamos una versión con cuerpo de PLA de 52.7 g que osciló durante el ascenso; para GAMMA cambiamos a PLA-AERO y opalina y bajamos a 44.7 g.</p>
+        <p>El <b style="color:#fff">cuerpo de opalina</b> se enrolló a mano y se cerró con cinta. El <b style="color:#fff">papel ignífugo</b>, fabricado en laboratorio, protege el paracaídas de los gases calientes de la carga de eyección.</p>
+      </div>
+      <div class="rev">
+        <h3>Ensamble</h3>
+        <p>Las piezas impresas pasaron por control de calidad antes del ensamble. El portamotor y las aletas se unieron al cuerpo de opalina; dentro del cuerpo se guardó el paracaídas, atado a la ojiva, y el altímetro se alojó en la ojiva para registrar la altura máxima. El cohete terminado lleva impresa la identidad del equipo y el número 01.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ================= 06 · EXPERIMENTACIÓN Y SIMULACIÓN ================= -->
+<section id="pruebas">
+  <div class="cont">
+    <div class="rev">
+      <div class="etiqueta">06 · Experimentación y simulación</div>
+      <h2>Medir antes de volar.</h2>
+    </div>
+
+    <div class="dos mt">
+      <div class="rev">
+        <div class="etiqueta">Prueba estática · corrida 3</div>
+        <h3>El empuje, medido en tierra.</h3>
+        <p>Fijamos el motor en una base impresa en 3D sobre un sensor de fuerza PASCO, conectado por Bluetooth a SPARKvue, en ceros y calibrado, con una frecuencia de muestreo de 100 Hz. El sensor registró 4,131 muestras en 41.5 s de grabación.</p>
+        <div class="tres mt-s">
+          <div><div class="num" style="font-size:2rem">12.55<small>N</small></div><div class="dato-lbl">Empuje máximo</div></div>
+          <div><div class="num" style="font-size:2rem">≈1.04<small>s</small></div><div class="dato-lbl">Combustión</div></div>
+          <div><div class="num" style="font-size:2rem">≈2.1<small>N·s</small></div><div class="dato-lbl">Impulso total</div></div>
+        </div>
+        <p class="tenue mt-s" style="font-size:.85rem">El impulso es el área bajo la curva, integrada desde los datos crudos de la corrida 3. Para el modelo de MATLAB usamos un empuje promedio de 1.774 N durante 1.06 s.</p>
+      </div>
+      <div class="tarjeta empuje rev" aria-label="Curva de empuje contra tiempo del motor Estes A10-3T">
+        <svg viewBox="0 0 880 400" role="img" aria-labelledby="empTit">
+          <title id="empTit">Curva empuje–tiempo, prueba estática, corrida 3: pico de 12.55 N y caída en aproximadamente un segundo</title>
+          <defs><linearGradient id="gradEmpuje" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+          <g transform="translate(60,24)">
+            <line class="rej" x1="0" y1="0" x2="800" y2="0"/><line class="rej" x1="0" y1="91.4" x2="800" y2="91.4"/><line class="rej" x1="0" y1="182.9" x2="800" y2="182.9"/><line class="rej" x1="0" y1="274.3" x2="800" y2="274.3"/>
+            <line class="eje" x1="0" y1="320" x2="800" y2="320"/><line class="eje" x1="0" y1="0" x2="0" y2="320"/>
+            <text x="-12" y="4" text-anchor="end">14</text><text x="-12" y="95" text-anchor="end">10</text><text x="-12" y="187" text-anchor="end">6</text><text x="-12" y="278" text-anchor="end">2</text><text x="-12" y="324" text-anchor="end">0</text>
+            <text x="0" y="344" text-anchor="middle">0</text><text x="222" y="344" text-anchor="middle">0.5</text><text x="444" y="344" text-anchor="middle">1.0</text><text x="667" y="344" text-anchor="middle">1.5</text>
+            <text x="400" y="370" text-anchor="middle">Tiempo desde el encendido (s)</text>
+            <text x="-46" y="160" text-anchor="middle" transform="rotate(-90 -46 160)">Fuerza (N)</text>
+            <path class="area" d="M0.0,320.0 L4.4,320.0 L8.9,319.9 L13.3,320.0 L17.8,319.8 L22.2,319.9 L26.7,319.8 L31.1,319.8 L35.6,319.9 L40.0,319.9 L44.4,319.9 L48.9,319.8 L53.3,320.0 L57.8,319.9 L62.2,319.8 L66.7,319.9 L71.1,319.9 L75.6,319.9 L80.0,319.8 L84.4,319.9 L88.9,319.9 L93.3,319.9 L97.8,319.9 L102.2,319.8 L106.7,319.9 L111.1,319.9 L115.6,319.8 L120.0,319.9 L124.4,319.8 L128.9,319.8 L133.3,319.9 L137.8,319.8 L142.2,303.5 L146.7,299.6 L151.1,254.4 L155.6,150.9 L160.0,33.2 L164.4,46.6 L168.9,66.1 L173.3,95.7 L177.8,69.3 L182.2,76.2 L186.7,103.5 L191.1,108.1 L195.6,122.7 L200.0,133.7 L204.4,188.3 L208.9,234.7 L213.3,273.2 L217.8,286.2 L222.2,289.2 L226.7,291.8 L231.1,298.7 L235.6,293.2 L240.0,296.7 L244.4,300.0 L248.9,298.7 L253.3,299.8 L257.8,298.4 L262.2,299.1 L266.7,298.4 L271.1,298.5 L275.6,298.5 L280.0,298.4 L284.4,298.1 L288.9,300.6 L293.3,296.5 L297.8,297.6 L302.2,295.7 L306.7,298.0 L311.1,297.2 L315.6,295.8 L320.0,296.2 L324.4,296.5 L328.9,297.0 L333.3,297.4 L337.8,296.1 L342.2,297.2 L346.7,297.0 L351.1,296.8 L355.6,297.0 L360.0,297.0 L364.4,297.2 L368.9,296.6 L373.3,296.7 L377.8,295.9 L382.2,296.2 L386.7,296.3 L391.1,296.7 L395.6,296.9 L400.0,296.7 L404.4,296.7 L408.9,297.3 L413.3,297.9 L417.8,297.6 L422.2,297.9 L426.7,297.2 L431.1,297.2 L435.6,297.6 L440.0,296.7 L444.4,297.3 L448.9,296.7 L453.3,296.0 L457.8,296.6 L462.2,296.7 L466.7,296.5 L471.1,296.6 L475.6,295.9 L480.0,295.4 L484.4,295.7 L488.9,295.3 L493.3,295.1 L497.8,294.9 L502.2,294.5 L506.7,293.8 L511.1,293.7 L515.6,293.0 L520.0,294.3 L524.4,293.7 L528.9,293.7 L533.3,292.9 L537.8,293.3 L542.2,293.9 L546.7,293.9 L551.1,293.2 L555.6,292.5 L560.0,293.4 L564.4,297.5 L568.9,301.2 L573.3,306.2 L577.8,309.8 L582.2,311.8 L586.7,314.4 L591.1,315.4 L595.6,316.4 L600.0,317.1 L604.4,317.8 L608.9,318.0 L613.3,318.3 L617.8,318.4 L622.2,318.6 L626.7,318.6 L631.1,318.6 L635.6,318.6 L640.0,318.7 L644.4,318.7 L648.9,318.5 L653.3,318.6 L657.8,318.6 L662.2,318.7 L666.7,318.7 L671.1,318.7 L675.6,318.8 L680.0,318.8 L684.4,318.8 L688.9,318.9 L693.3,318.9 L697.8,318.7 L702.2,318.9 L706.7,318.9 L711.1,318.9 L715.6,319.0 L720.0,318.9 L724.4,319.0 L728.9,318.9 L733.3,319.0 L737.8,318.9 L742.2,319.0 L746.7,319.1 L751.1,319.0 L755.6,319.0 L760.0,318.9 L764.4,318.9 L768.9,319.0 L773.3,319.0 L777.8,319.1 L782.2,319.0 L786.7,318.9 L791.1,318.9 L795.6,318.9 L800.0,319.0 L800,320 L0,320 Z"/>
+            <path class="curva dibujar" d="M0.0,320.0 L4.4,320.0 L8.9,319.9 L13.3,320.0 L17.8,319.8 L22.2,319.9 L26.7,319.8 L31.1,319.8 L35.6,319.9 L40.0,319.9 L44.4,319.9 L48.9,319.8 L53.3,320.0 L57.8,319.9 L62.2,319.8 L66.7,319.9 L71.1,319.9 L75.6,319.9 L80.0,319.8 L84.4,319.9 L88.9,319.9 L93.3,319.9 L97.8,319.9 L102.2,319.8 L106.7,319.9 L111.1,319.9 L115.6,319.8 L120.0,319.9 L124.4,319.8 L128.9,319.8 L133.3,319.9 L137.8,319.8 L142.2,303.5 L146.7,299.6 L151.1,254.4 L155.6,150.9 L160.0,33.2 L164.4,46.6 L168.9,66.1 L173.3,95.7 L177.8,69.3 L182.2,76.2 L186.7,103.5 L191.1,108.1 L195.6,122.7 L200.0,133.7 L204.4,188.3 L208.9,234.7 L213.3,273.2 L217.8,286.2 L222.2,289.2 L226.7,291.8 L231.1,298.7 L235.6,293.2 L240.0,296.7 L244.4,300.0 L248.9,298.7 L253.3,299.8 L257.8,298.4 L262.2,299.1 L266.7,298.4 L271.1,298.5 L275.6,298.5 L280.0,298.4 L284.4,298.1 L288.9,300.6 L293.3,296.5 L297.8,297.6 L302.2,295.7 L306.7,298.0 L311.1,297.2 L315.6,295.8 L320.0,296.2 L324.4,296.5 L328.9,297.0 L333.3,297.4 L337.8,296.1 L342.2,297.2 L346.7,297.0 L351.1,296.8 L355.6,297.0 L360.0,297.0 L364.4,297.2 L368.9,296.6 L373.3,296.7 L377.8,295.9 L382.2,296.2 L386.7,296.3 L391.1,296.7 L395.6,296.9 L400.0,296.7 L404.4,296.7 L408.9,297.3 L413.3,297.9 L417.8,297.6 L422.2,297.9 L426.7,297.2 L431.1,297.2 L435.6,297.6 L440.0,296.7 L444.4,297.3 L448.9,296.7 L453.3,296.0 L457.8,296.6 L462.2,296.7 L466.7,296.5 L471.1,296.6 L475.6,295.9 L480.0,295.4 L484.4,295.7 L488.9,295.3 L493.3,295.1 L497.8,294.9 L502.2,294.5 L506.7,293.8 L511.1,293.7 L515.6,293.0 L520.0,294.3 L524.4,293.7 L528.9,293.7 L533.3,292.9 L537.8,293.3 L542.2,293.9 L546.7,293.9 L551.1,293.2 L555.6,292.5 L560.0,293.4 L564.4,297.5 L568.9,301.2 L573.3,306.2 L577.8,309.8 L582.2,311.8 L586.7,314.4 L591.1,315.4 L595.6,316.4 L600.0,317.1 L604.4,317.8 L608.9,318.0 L613.3,318.3 L617.8,318.4 L622.2,318.6 L626.7,318.6 L631.1,318.6 L635.6,318.6 L640.0,318.7 L644.4,318.7 L648.9,318.5 L653.3,318.6 L657.8,318.6 L662.2,318.7 L666.7,318.7 L671.1,318.7 L675.6,318.8 L680.0,318.8 L684.4,318.8 L688.9,318.9 L693.3,318.9 L697.8,318.7 L702.2,318.9 L706.7,318.9 L711.1,318.9 L715.6,319.0 L720.0,318.9 L724.4,319.0 L728.9,318.9 L733.3,319.0 L737.8,318.9 L742.2,319.0 L746.7,319.1 L751.1,319.0 L755.6,319.0 L760.0,318.9 L764.4,318.9 L768.9,319.0 L773.3,319.0 L777.8,319.1 L782.2,319.0 L786.7,318.9 L791.1,318.9 L795.6,318.9 L800.0,319.0"/>
+            <text x="190" y="30" style="fill:#fff">Pico 12.55 N</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="tres mt">
+      <div class="tarjeta rev"><div class="etiqueta">Paracaídas</div><h3>Pruebas de descenso</h3><p>Soltamos el paracaídas atado a la ojiva desde unos 12 m, a veces con una masa que simulaba el altímetro, y medimos con cronómetro el tiempo de caída y cuánto se desplazaba horizontalmente. Así elegimos el diseño hexagonal de polietileno que voló en GAMMA.</p></div>
+      <div class="tarjeta rev"><div class="etiqueta">SolidWorks</div><h3>Diseño de piezas</h3><p>Modelamos ojiva, aletas y portamotor como piezas imprimibles. Esto nos dio la geometría exacta para el análisis de estabilidad y archivos listos para la impresión 3D.</p></div>
+      <div class="tarjeta rev"><div class="etiqueta">MATLAB + RPL</div><h3>Simulación del vuelo</h3><p>MATLAB nos dio un modelo propio, fase por fase, con ecuaciones que entendemos y podemos modificar. Rocket Physics Lab Sinaloa nos permitió simular el cohete real con su masa, geometría, motor y sitio de lanzamiento, y revisar su estabilidad.</p></div>
+    </div>
+
+    <div class="mt rev">
+      <div class="etiqueta">MATLAB · simulación por fases</div>
+      <h3>Del modelo a las gráficas.</h3>
+      <p class="lead">Cada fase usa como condiciones iniciales las finales de la anterior: masa de 0.0447 kg, empuje promedio de 1.774 N durante 1.06 s, coeficientes de arrastre de 0.517, 0.876 y 0.608 para las fases II, III y IV, y un paracaídas de 0.1257 m².</p>
+    </div>
+    <div class="matlab-grid mt-s">
+      <figure class="figura rev"><img src="matlab-fase1-s.png" alt="MATLAB, Fase I: posición contra tiempo" loading="lazy"><figcaption>Fase I · s(t)</figcaption></figure>
+      <figure class="figura rev"><img src="matlab-fase2-s.png" alt="MATLAB, Fase II: posición contra tiempo hasta el apogeo" loading="lazy"><figcaption>Fase II · s(t)</figcaption></figure>
+      <figure class="figura rev"><img src="matlab-fase3-s.png" alt="MATLAB, Fase III: posición contra tiempo hasta la separación" loading="lazy"><figcaption>Fase III · s(t)</figcaption></figure>
+      <figure class="figura rev"><img src="matlab-fase4-s.png" alt="MATLAB, Fase IV: posición contra tiempo durante el descenso con paracaídas" loading="lazy"><figcaption>Fase IV · s(t)</figcaption></figure>
+      <figure class="figura rev"><img src="matlab-fase1-v.png" alt="MATLAB, Fase I: velocidad contra tiempo" loading="lazy"><figcaption>Fase I · v(t)</figcaption></figure>
+      <figure class="figura rev"><img src="matlab-fase2-v.png" alt="MATLAB, Fase II: velocidad contra tiempo" loading="lazy"><figcaption>Fase II · v(t)</figcaption></figure>
+      <figure class="figura rev"><img src="matlab-fase3-v.png" alt="MATLAB, Fase III: velocidad contra tiempo" loading="lazy"><figcaption>Fase III · v(t)</figcaption></figure>
+      <figure class="figura rev"><img src="matlab-fase4-v.png" alt="MATLAB, Fase IV: velocidad contra tiempo" loading="lazy"><figcaption>Fase IV · v(t)</figcaption></figure>
+    </div>
+    <div class="dos mt">
+      <pre class="codigo rev"><span class="c">% Fase II: MaxQ -&gt; Apogeo (arrastre cuadrático)</span>
+FaseII_c   = rho*Cd*A/(2*m);
+FaseII_phi = atan(vi*sqrt(c/9.81));
+FaseII_q   = sqrt(9.81*c);
+v(t) = sqrt(9.81/c)*tan(phi - q*(t - ti));
+s(t) = si + (1/c)*log(cos(phi - q*(t - ti))/cos(phi));
+FaseII_tf  = ti + phi/q;   <span class="c">% instante del apogeo</span></pre>
+      <div class="rev">
+        <table class="tabla">
+          <thead><tr><th>Evento (MATLAB)</th><th>t</th><th>v</th><th>s</th></tr></thead>
+          <tbody>
+            <tr><td>Fin del empuje (MaxQ)</td><td>1.06 s</td><td>31.67 m/s</td><td><b>16.78 m</b></td></tr>
+            <tr><td>Apogeo</td><td>3.92 s</td><td>0 m/s</td><td><b>59.46 m</b></td></tr>
+            <tr><td>Separación</td><td>4.06 s</td><td>−1.33 m/s</td><td><b>59.36 m</b></td></tr>
+            <tr><td>Aterrizaje</td><td>+19.06 s</td><td>−3.15 m/s</td><td><b>0 m</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ================= 07 · LA FÍSICA DEL VUELO ================= -->
+<section id="fisica">
+  <div class="cont">
+    <div class="rev">
+      <div class="etiqueta">07 · La física del vuelo</div>
+      <h2>Cuatro fases, una ecuación.</h2>
+      <p class="lead">Todo el vuelo se describe con la segunda ley de Newton: m·dv/dt = T − D − m·g. Lo que cambia de una fase a otra es qué fuerzas actúan y hacia dónde.</p>
+    </div>
+    <div class="fases mt">
+      <div class="tarjeta fase rev"><div class="rom">FASE I</div><h3>Despegue → MaxQ</h3><p>El motor empuja hacia arriba durante ~1.06 s. RPL calcula una fuerza promedio de 1.34 N, aceleración de 29.88 m/s² y una velocidad máxima de 31.67 m/s a 16.78 m de altura.</p><div class="fz"><span>Empuje</span><span>Peso</span><span>Arrastre</span></div></div>
+      <div class="tarjeta fase rev"><div class="rom">FASE II</div><h3>MaxQ → Apogeo</h3><p>Sin empuje, el peso y el arrastre frenan el cohete. La aceleración cae a unos −11 m/s² y el cohete sube por inercia hasta el apogeo de 56.7 m a los 2.87 s de esta fase.</p><div class="fz"><span>Peso</span><span>Arrastre</span></div></div>
+      <div class="tarjeta fase rev"><div class="rom">FASE III</div><h3>Apogeo → Separación</h3><p>El cohete empieza a caer mientras se quema el retardo de 3 s del motor. En nuestro vuelo esta fase fue muy breve: la eyección ocurrió prácticamente en el apogeo.</p><div class="fz"><span>Peso</span><span>Arrastre</span></div></div>
+      <div class="tarjeta fase rev"><div class="rom">FASE IV</div><h3>Recuperación</h3><p>El paracaídas se abre, el arrastre iguala al peso (≈0.44 N) y el cohete baja a velocidad terminal constante de 3.14 m/s durante unos 19 s hasta tocar suelo.</p><div class="fz"><span>Peso</span><span>Arrastre</span></div></div>
+    </div>
+
+    <div class="mt rev">
+      <div class="tabs" role="tablist" aria-label="Gráficas del vuelo simulado en RPL">
+        <button class="tab" role="tab" aria-selected="true" aria-controls="p-f" id="t-f">Fuerzas F(t)</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p-a" id="t-a">Aceleración a(t)</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p-v" id="t-v">Velocidad v(t)</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p-s" id="t-s">Posición s(t)</button>
+      </div>
+      <div class="panel activo" id="p-f" role="tabpanel" aria-labelledby="t-f"><div><h3>F(t) · Fuerzas en newtons</h3><p>El empuje alcanza ≈1.8 N y la suma de fuerzas ≈1.35 N durante la fase I. Al terminar el empuje, la suma cae a ≈−0.62 N. En la fase IV el arrastre sube a ≈0.44 N, iguala al peso, y la suma de fuerzas queda en cero hasta el aterrizaje.</p></div><figure class="figura blanca"><img src="grafica-fuerzas.png" alt="Gráfica de fuerzas y suma de fuerzas contra tiempo: empuje, peso, arrastre y suma" loading="lazy"></figure></div>
+      <div class="panel" id="p-a" role="tabpanel" aria-labelledby="t-a"><div><h3>a(t) · Aceleración en m/s²</h3><p>La máxima es de ≈30 m/s² durante la fase I. En la fase II cae a su mínimo, ≈−11 m/s², y se acerca a −g conforme el cohete pierde velocidad. Al abrirse el paracaídas aparece un pico que frena la caída y la aceleración se estabiliza en ≈0 m/s².</p></div><figure class="figura blanca"><img src="grafica-aceleracion.png" alt="Gráfica de aceleración contra tiempo" loading="lazy"></figure></div>
+      <div class="panel" id="p-v" role="tabpanel" aria-labelledby="t-v"><div><h3>v(t) · Velocidad en m/s</h3><p>La velocidad sube hasta 31.67 m/s al final del empuje, baja a cero en el apogeo y, con el paracaídas abierto, se vuelve una línea horizontal en −3.14 m/s: la velocidad terminal. Es negativa porque el eje vertical apunta hacia arriba.</p></div><figure class="figura blanca"><img src="grafica-velocidad.png" alt="Gráfica de velocidad contra tiempo" loading="lazy"></figure></div>
+      <div class="panel" id="p-s" role="tabpanel" aria-labelledby="t-s"><div><h3>s(t) · Posición en metros</h3><p>Al final de la fase I el cohete está a ≈16 m; en la fase II sigue subiendo cada vez más lento hasta el apogeo de 56.7 m. Con el paracaídas abierto, la altura baja casi en línea recta hasta cero. El vuelo completo dura ≈22.2 s.</p></div><figure class="figura blanca"><img src="grafica-posicion.png" alt="Gráfica de posición contra tiempo" loading="lazy"></figure></div>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ================= 08 · CAMPAÑA DE LANZAMIENTO ================= -->
+<section id="campana">
+  <div class="cont">
+    <div class="rev">
+      <div class="etiqueta">08 · Campaña de lanzamiento</div>
+      <h2>Dos vuelos de campo.</h2>
+      <p class="lead">Cada vuelo quedó registrado en la plataforma oficial de Rocket Tec Sinaloa 2026 con su bitácora, sus fotografías y sus videos.</p>
+    </div>
+
+    <div class="misiones mt">
+      <div class="tarjeta mision rev">
+        <div class="head"><div><div class="dato-lbl" style="margin:0 0 6px">27 nov 2026 · 12:50</div><div class="vent">BETA-2</div></div><span class="estado">Recuperado</span></div>
+        <p>Primer lanzamiento, con una versión de cuerpo de PLA. Encendió, salió de la base y presentó ligeras oscilaciones a mitad del recorrido que se corrigieron. El paracaídas se desplegó por completo.</p>
+        <dl><dt>Versión</dt><dd>PLA</dd><dt>Masa</dt><dd>52.7 g</dd><dt>Motor</dt><dd>Estes A10-3T</dd><dt>Altímetro</dt><dd>No se utilizó</dd><dt>Lección</dt><dd>Con un cuerpo de PLA el centro de masa cambia y la simulación ya no aplica: había que construir todo en PLA-AERO.</dd></dl>
+      </div>
+      <div class="tarjeta mision final rev">
+        <div class="head"><div><div class="dato-lbl" style="margin:0 0 6px">4 dic 2026 · 11:06</div><div class="vent">GAMMA-502-01</div></div><span class="estado">Misión completada</span></div>
+        <p>Lanzamiento final en la cancha de futbol del Tec, Campus Sinaloa. Ascenso rectilíneo y principalmente vertical, paracaídas desplegado por completo en el apogeo y descenso controlado, con una ligera deriva hacia el río por el viento.</p>
+        <dl><dt>Versión</dt><dd>PLA-AERO</dd><dt>Masa</dt><dd>44.7 g</dd><dt>Condiciones</dt><dd>39 °C · 28 % de humedad</dd><dt>Apogeo medido</dt><dd>57 m (meta: 50–70 m)</dd><dt>Estado final</dt><dd>Recuperado completo, aterrizaje suave, sin quemaduras en el paracaídas ni daños en la estructura.</dd></dl>
+      </div>
+    </div>
+
+    <div class="tres mt">
+      <figure class="figura bn rev"><img src="beta2-grupal.jpg" alt="Foto grupal del equipo en el lanzamiento BETA-2" loading="lazy"><figcaption>BETA-2 · 27 de noviembre de 2026.</figcaption></figure>
+      <figure class="figura bn rev"><img src="gamma-antes.jpg" alt="Foto grupal oficial antes del lanzamiento GAMMA" loading="lazy"><figcaption>GAMMA · foto oficial antes del lanzamiento.</figcaption></figure>
+      <figure class="figura bn rev"><img src="gamma-despues.jpg" alt="Foto grupal oficial después de la recuperación GAMMA, con el cohete y el paracaídas recuperados en el pasto" loading="lazy"><figcaption>GAMMA · foto oficial después de la recuperación, con el cohete y el paracaídas en el pasto.</figcaption></figure>
+    </div>
+
+    <div class="videos mt">
+      <figure class="figura rev">
+        <video controls playsinline preload="metadata" poster="poster-lenta.jpg"><source src="despegue-camara-lenta.mp4" type="video/mp4">Tu navegador no reproduce video. <a href="despegue-camara-lenta.mp4">Descarga el video</a>.</video>
+        <figcaption><b>Despegue en cámara lenta</b> · encendido, despegue y primeros instantes del ascenso. <a href="despegue-camara-lenta.mp4" target="_blank" rel="noopener">Abrir video ↗</a></figcaption>
+      </figure>
+      <figure class="figura rev">
+        <video controls playsinline preload="metadata" poster="poster-completo.jpg"><source src="vuelo-completo.mp4" type="video/mp4">Tu navegador no reproduce video. <a href="vuelo-completo.mp4">Descarga el video</a>.</video>
+        <figcaption><b>Vuelo completo</b> · grabación continua a velocidad normal, del despegue al aterrizaje. <a href="vuelo-completo.mp4" target="_blank" rel="noopener">Abrir video ↗</a></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ================= 09 · RESULTADOS ================= -->
+<section id="resultados">
+  <div class="cont">
+    <div class="rev">
+      <div class="etiqueta">09 · Resultados y capacidad predictiva</div>
+      <h2>La predicción, frente a la realidad.</h2>
+    </div>
+
+    <div class="altitud mt">
+      <div class="medidor rev" aria-label="Comparación de apogeos: MATLAB 59.46 m, altímetro 57 m, RPL 56.7 m; meta de 50 a 70 m">
+        <div class="meta" style="bottom:62.5%;height:25%"><span>Meta 50–70 m</span></div>
+        <div class="marca" style="bottom:100%">80 m</div>
+        <div class="marca" style="bottom:75%">60 m</div>
+        <div class="marca" style="bottom:50%">40 m</div>
+        <div class="marca" style="bottom:25%">20 m</div>
+        <div class="barras">
+          <div class="barra b2" data-v="59.46"><span class="v">59.46 m</span><span class="n">MATLAB</span></div>
+          <div class="barra b1" data-v="57"><span class="v">57 m</span><span class="n">Altímetro</span></div>
+          <div class="barra b3" data-v="56.7"><span class="v">56.7 m</span><span class="n">RPL</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="tarjeta error-box rev">
+          <div class="dato-lbl" style="margin:0 0 14px">Error porcentual · RPL vs. altímetro</div>
+          <div class="num">0.53<small>%</small></div>
+          <p class="tenue mt-s">e = |56.7 − 57| / 57 × 100 %</p>
+        </div>
+        <table class="tabla mt-s rev">
+          <thead><tr><th>Fuente</th><th>Apogeo</th><th>Error vs. altímetro</th></tr></thead>
+          <tbody>
+            <tr><td>Altímetro Estes (medición)</td><td><b>57 m</b></td><td>—</td></tr>
+            <tr><td>Rocket Physics Lab</td><td><b>56.7 m</b></td><td>0.53 %</td></tr>
+            <tr><td>MATLAB (modelo por fases)</td><td><b>59.46 m</b></td><td>4.32 %</td></tr>
+          </tbody>
+        </table>
+        <figure class="figura mt-s rev"><img src="altimetro-57m.jpg" alt="Altímetro Estes mostrando 57 metros junto al cohete recuperado en el pasto" loading="lazy"><figcaption>Lectura del altímetro tras la recuperación: 57 m.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="dos mt">
+      <div class="rev">
+        <h3>Lo que observamos</h3>
+        <p>El cohete subió de forma estable y casi vertical, sin giros notorios. El paracaídas se abrió por completo al llegar al apogeo y la ojiva bajó recta y controlada, con una ligera deriva hacia el río por las corrientes de aire. El aterrizaje fue suave y recuperamos el cohete completo.</p>
+        <p>Nuestra hipótesis pedía que MATLAB y RPL difirieran en menos de 10 %: la diferencia fue de 4.9 %. Frente al vuelo real, RPL quedó a 0.3 m de la medición, por debajo del 5–15 % que reportan trabajos previos.</p>
+      </div>
+      <div class="rev">
+        <h3>Por qué difieren las predicciones</h3>
+        <p><b style="color:#fff">MATLAB vs. RPL:</b> nuestro modelo usa empuje promedio constante, masa constante y un coeficiente de arrastre fijo por fase; RPL usa la curva real del motor y modela el arrastre de otra forma. Ambos parten de la misma física, pero las simplificaciones mueven el apogeo unos metros.</p>
+        <p><b style="color:#fff">Predicción vs. vuelo:</b> ráfagas de viento, imperfecciones del cuerpo enrollado a mano, los bordes de cinta, pequeños dobleces en las aletas y la resolución del altímetro, que solo da dos cifras significativas.</p>
+        <p><b style="color:#fff">Un error que corregimos:</b> la primera simulación en RPL daba 67.9 m porque una fase se había configurado sin arrastre. Al activarlo, la predicción quedó en 56.7 m.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ================= 10 · APRENDIZAJES ================= -->
+<section id="aprendizajes">
+  <div class="cont">
+    <div class="rev">
+      <div class="etiqueta">10 · Aprendizajes y conclusiones</div>
+      <p class="cita">Empezamos construyendo para ver qué pasaba. Terminamos prediciendo qué iba a pasar y midiendo qué tan cerca estuvimos.</p>
+    </div>
+
+    <div class="dos mt">
+      <div class="rev">
+        <h3>De lo empírico a lo predictivo</h3>
+        <p>En BETA-2 volamos sin altímetro y con un cuerpo de PLA que no correspondía a la simulación: el cohete subió, pero no podíamos decir qué tan bien lo habíamos predicho. Para GAMMA cada pieza se pesó, cada masa entró a RPL y el motor se caracterizó en tierra. Esa disciplina es la que convirtió un lanzamiento en un experimento.</p>
+        <h3 class="mt-s">Principales dificultades</h3>
+        <ul class="lista">
+          <li>Configurar correctamente los simuladores: una sola fase sin arrastre en RPL nos dio 10 m de más.</li>
+          <li>El tiempo de impresión: cada pieza tardaba y podía salir mal, así que no pudimos probar todas las ideas que teníamos.</li>
+          <li>El cuerpo de opalina, enrollado a mano y cerrado con cinta, no quedó completamente liso.</li>
+          <li>Pasar de un cuerpo de PLA a PLA-AERO cambió el centro de masa y obligó a rehacer el modelo.</li>
+        </ul>
+      </div>
+      <div class="rev">
+        <h3>Lo que aprendimos</h3>
+        <ul class="lista">
+          <li><b style="color:#fff">Física:</b> la segunda ley de Newton describe el vuelo completo si se aplica por fases, y el arrastre importa tanto como el empuje.</li>
+          <li><b style="color:#fff">Matemáticas:</b> resolver ecuaciones diferenciales con condiciones iniciales encadenadas, y medir la calidad de una predicción con el error porcentual.</li>
+          <li><b style="color:#fff">Computación:</b> una simulación es tan buena como los datos que recibe; de nada sirve el software si la masa o el motor no son los reales.</li>
+        </ul>
+        <h3 class="mt-s">Mejoras para el siguiente vuelo</h3>
+        <ul class="lista">
+          <li>Reducir el peso de la opalina o sustituir el cuerpo por un tubo prefabricado o impreso, sin bordes de cinta.</li>
+          <li>Fabricar la guía en PLA-AERO.</li>
+          <li>Dedicar más tiempo a dominar los simuladores y a probar ideas con materiales que no requieran impresión.</li>
+          <li>Usar un altímetro con mayor resolución para comparar con más cifras significativas.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tarjeta mt rev">
+      <h3>Reflexión del equipo</h3>
+      <p>La altura que alcanzó TECATEX LIGHT no fue lo más importante del proyecto. Lo valioso fue entender por qué alcanzó esa altura y poder anticiparla antes de encender el motor. Aprendimos que la ingeniería no es acertar a la primera, sino medir, equivocarse, corregir el modelo y volver a medir, y que eso solo funciona cuando cada integrante confía en el trabajo de los demás.</p>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ================= 11 · DOCUMENTACIÓN ================= -->
+<section id="documentacion">
+  <div class="cont">
+    <div class="dos">
+      <div class="rev">
+        <div class="etiqueta">11 · Documentación del proyecto</div>
+        <h2>El reporte de vuelo.</h2>
+        <p class="lead">Nuestro reporte científico IMRaD reúne el marco teórico, los modelos fisicomatemáticos de las cuatro fases, la simulación en MATLAB y RPL, las pruebas experimentales y la discusión de resultados.</p>
+      </div>
+      <div class="rev">
+        <p><b style="color:#fff">Resumen.</b> Diseñamos, modelamos, simulamos, construimos y lanzamos un prototipo de 34.6 cm y 44.7 g, propulsado por un motor Estes A10-3T y equipado con altímetro y paracaídas hexagonal. El diseño mostró un margen estático de 2.2 calibres, una aceleración promedio de 29.88 m/s² durante el empuje y una velocidad máxima de 31.67 m/s. El apogeo medido fue de 57 m frente a 56.7 m predichos por RPL, un error de 0.53 %, con recuperación íntegra y velocidad terminal de 3.14 m/s. Concluimos que las simulaciones alimentadas con las propiedades reales del cohete sí logran anticipar su desempeño.</p>
+        <div class="links mt-s">
+          <a class="btn lleno" href="AD26_F1025B_Grupo502_Equipo01_IMRaD.pdf" target="_blank" rel="noopener">Leer reporte IMRaD</a>
+          <a class="btn vacio" href="https://echucuan.github.io/rpl/" target="_blank" rel="noopener">Rocket Physics Lab ↗</a>
+          <a class="btn vacio" href="https://echucuan.github.io/rocketTecSinaloa2026/bitacoras/lanzamientos.html" target="_blank" rel="noopener">Rocket Tec Sinaloa 2026 ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt rev"><h3>Galería</h3></div>
+    <div class="galeria mt-s">
+      <figure class="figura bn g2 rev"><img src="gamma-despues.jpg" alt="Equipo después de la recuperación GAMMA" loading="lazy"></figure>
+      <figure class="figura bn gv rev"><img src="cohete-tecatex-light.jpg" alt="Cohete TECATEX LIGHT terminado" loading="lazy"></figure>
+      <figure class="figura bn rev"><img src="altimetro-57m.jpg" alt="Altímetro marcando 57 m" loading="lazy"></figure>
+      <figure class="figura bn rev"><img src="beta2-grupal.jpg" alt="Equipo en BETA-2" loading="lazy"></figure>
+      <figure class="figura bn gv rev"><img src="poster-completo.jpg" alt="Fotograma del video del vuelo completo" loading="lazy"></figure>
+      <figure class="figura bn rev"><img src="gamma-antes.jpg" alt="Equipo antes del lanzamiento GAMMA" loading="lazy"></figure>
+      <figure class="figura bn rev"><img src="poster-lenta.jpg" alt="Fotograma del despegue en cámara lenta" loading="lazy"></figure>
+    </div>
+
+    <div class="dos mt">
+      <div class="rev">
+        <h3>Agradecimientos</h3>
+        <p><b style="color:#fff">Mtro. Edgar Alonso Chucuán Martínez</b>, profesor de Física del Tecnológico de Monterrey, Campus Sinaloa, y profesor principal del reto, por orientarnos durante todo el proceso y por las herramientas que hicieron posible el proyecto, entre ellas Rocket Physics Lab Sinaloa.</p>
+        <p><b style="color:#fff">Mtra. Kassandra Meza Ibarra</b>, especialista en la práctica de la ingeniería, por guiarnos en las actividades de laboratorio y apoyarnos durante las ventanas de lanzamiento.</p>
+        <p>Al <b style="color:#fff">Tecnológico de Monterrey, Campus Sinaloa</b>, y a nuestros socios formadores, <b style="color:#fff">Optimen</b> y el <b style="color:#fff">Clúster Aeroespacial del Bajío</b>.</p>
+        <h3 class="mt-s">Créditos</h3>
+        <p class="tenue">Contenido, fotografías, videos, gráficas y datos: equipo TECATEX AEROSPACE (Grupo 502, Equipo 01). Simulaciones realizadas en Rocket Physics Lab Sinaloa y MATLAB; piezas diseñadas en SolidWorks.</p>
+      </div>
+      <div class="rev">
+        <h3>Referencias</h3>
+        <div class="refs" style="columns:1">
+          <p>Anderson, J. D. (2017). <i>Fundamentals of aerodynamics</i> (6.ª ed.). McGraw-Hill Education.</p>
+          <p>Barrowman, J. S. (1967). <i>The practical calculation of the aerodynamic characteristics of slender finned vehicles</i> [Tesis de maestría, The Catholic University of America]. NASA Technical Reports Server. <a href="https://ntrs.nasa.gov/citations/20010047838" target="_blank" rel="noopener">ntrs.nasa.gov/citations/20010047838</a></p>
+          <p>Chucuán Martínez, E. A. (2026). <i>Rocket Physics Lab Sinaloa (RPL)</i> [Aplicación web]. Tecnológico de Monterrey, Campus Sinaloa. <a href="https://echucuan.github.io/rpl/" target="_blank" rel="noopener">echucuan.github.io/rpl</a></p>
+          <p>Glenn Research Center. (s. f.). <i>Beginner's guide to aeronautics: rocket aerodynamics, flight of a model rocket, specific impulse, model rocket engine designation, rocket stability</i>. NASA. <a href="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/" target="_blank" rel="noopener">www1.grc.nasa.gov/beginners-guide-to-aeronautics</a></p>
+          <p>Knacke, T. W. (1992). <i>Parachute recovery systems design manual</i> (NWC TP 6575). Para Publishing / Naval Weapons Center. <a href="https://apps.dtic.mil/sti/pdfs/ADA247666.pdf" target="_blank" rel="noopener">apps.dtic.mil/sti/pdfs/ADA247666.pdf</a></p>
+          <p>Ling, S. J., Sanny, J. y Moebs, W. (2016). <i>University physics, Volume 1</i>. OpenStax. <a href="https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion" target="_blank" rel="noopener">openstax.org</a></p>
+          <p>Moschidis, P. G., Bithas, P. S. y Meyer, F. (2026). Design, fabrication, and testing of a 3D-printed model rocket with integrated telemetry systems. <i>Sensors, 26</i>(16), 5022. <a href="https://doi.org/10.3390/s26165022" target="_blank" rel="noopener">doi.org/10.3390/s26165022</a></p>
+          <p>National Aeronautics and Space Administration. (2026, 30 de septiembre). <i>Sounding rockets overview</i>. <a href="https://www.nasa.gov/soundingrockets/overview/" target="_blank" rel="noopener">nasa.gov/soundingrockets/overview</a></p>
+          <p>Niskanen, S. (2013). <i>OpenRocket technical documentation</i>. OpenRocket. <a href="https://openrocket.info/documentation.html" target="_blank" rel="noopener">openrocket.info</a></p>
+          <p>Stine, G. H. y Stine, B. (2004). <i>Handbook of model rocketry</i> (7.ª ed.). Wiley.</p>
+          <p>Sutton, G. P. y Biblarz, O. (2017). <i>Rocket propulsion elements</i> (9.ª ed.). Wiley.</p>
+          <p class="tenue">La lista completa está en el reporte IMRaD.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="logo-horizontal-blanco.png" alt="TECATEX AEROSPACE">
+  <p class="slogan">De Sinaloa a la órbita.</p>
+  <p>TECATEX LIGHT · Grupo 502 · Equipo 01 · Rocket Tec Sinaloa 2026 · Reto F1025B</p>
+  <p>Tecnológico de Monterrey, Campus Sinaloa</p>
+  <p class="mt-s"><a href="#inicio">Volver arriba ↑</a></p>
+</footer>
+
+<div class="lightbox" role="dialog" aria-label="Imagen ampliada"><img src="" alt=""></div>
+<script src="main.js"></script>
+</body>
+</html>
